@@ -69,6 +69,7 @@ const Navbar = () => {
 								onClick={() => setOpen(!open)}
 								className="w-9 h-9 rounded-full bg-zinc-900 text-white flex items-center justify-center text-sm font-medium hover:bg-zinc-800 transition-colors"
 								aria-label="User menu"
+								aria-expanded={open}
 							>
 								{user.name?.charAt(0).toUpperCase() || "U"}
 							</button>
